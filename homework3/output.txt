@@ -1,0 +1,260 @@
+L2 MODEL OUTPUT:
+
+Confusion matrix:
+[[1915   78]
+ [ 150 1790]]
+
+Classification report:
+              precision    recall  f1-score   support
+
+           0       0.93      0.96      0.94      1993
+           1       0.96      0.92      0.94      1940
+
+    accuracy                           0.94      3933
+   macro avg       0.94      0.94      0.94      3933
+weighted avg       0.94      0.94      0.94      3933
+
+ROC AUC: 0.98854858
+Saved TF-IDF vectorizer and classifier to /models/
+Number of non-zero coefficients: 16368
+Top 15 positive words — CORE:
+trade 27.603140096927678
+merchants 21.920296471988756
+merchant 17.536092204913288
+marchants 13.360698459079293
+marchant 9.054099828283913
+factor 5.233045744723037
+staple 4.936186800643916
+commodities 3.9043613492519147
+chapman 3.162873589504003
+buy 3.068348509560305
+goods 2.993649977520384
+rich 2.8891422220462526
+ship 2.8820866305601607
+money 2.875830693972219
+london 2.632023841783462
+Top 15 negative words — NEG:
+god -2.749750512318752
+spirit -1.7655443187653528
+rome -1.7481212308413905
+enemies -1.7138433509955808
+power -1.710155543202638
+christ -1.6667960239047854
+pope -1.559507070994268
+unto -1.559478926028117
+faith -1.5029539465249453
+leaues -1.4996656243545257
+armie -1.3783390192809357
+battaile -1.335045974378696
+head -1.3257167255042135
+vertue -1.3241213124339068
+army -1.2882378560324963
+Ship comparison
+ shipping 1.1797513123992225
+Ship comparison
+ ships 2.628307463685102
+Ship comparison
+ ship 2.8820866305601607
+Examining chunks the model misclassified:
+
+ FALSE POSITIVES: NEG predicted as CORE
+Total: 78
+
+Example 1
+It hath been their hereditarie pra∣ctise, to stand vpon their garde, and to preuent their enemies; in their iourneies to vse admirable celeritie; to keepe their forces readie, and to haue them at hand; not to haue many irons at one time in the fire; nor long to manage warre with one nation, least by practise they become better warriors then themselues; not to spend their time and treasure in voyages of base account; nor at one cast to set at all, but to proceede leisurely and aduisedly; and, which is not the least policie amongst many, that their princes march in person in most of their actions.
+
+Example 2
+I tell thee, Golde is more plentifull there then Cop∣per is with vs: and for as much redde Copper as I can bring, Ile haue thrice the waight in Golde. Why man all their drip∣ping Pans and their Chamber pottes are pure Gold; and all the Chaines, with which they chaine vp their streetes, are massie Golde; all the Prisoners they take, are fetterd in Gold: and for Rubies and Diamonds, they goe forth on holydayes and gather 'hem by the Sea-shore, to hang on their childrens Coates, and sticke in their Capps, as common∣ly as our children weare Saffron guilt Brooches, and groates with hoales in 'hem. Scap. And is it a pleasant Countrie withall? Sea.
+
+Example 3
+If those who have
+      collected the prices of things in ancient times, therefore, had, during
+      this period, no reason to infer the diminution of the value of silver from
+      any observations which they had made upon the prices either of corn, or of
+      other commodities, they had still less reason to infer it from any
+      supposed increase of wealth and improvement. Second Period.—But how various soever may have been the opinions of
+      the learned concerning the progress of the value of silver during the
+      first period, they are unanimous concerning it during the second.
+
+Example 4
+It has as many Gates and Posterns as be dayes in a yeer: sixscore Buzzars or Market-places: above a thousand Bridges of stone: and such water as is every where potable. This City is not above a hundred miles from that marvellous wall, which Crisnagol their King (Zaintzon the 117 King some say) built 1000 yeeres ago, to keep out the invading Tartarr: a wall 1200 miles long; six fathoms high; twelve yards thick; and such as was seven and twenty yeeres erecting, by a continued labour of 750000 men. NANQVIN (the second Citie for grandeur and bravery, till of late,) was the China Metropolis. It elevates the Artick Pole 32 degr.
+
+Example 5
+I shall not need to looke backe into former ages, nor trouble The navigati∣on of the Eng∣lish famous, my selfe to search after old records that expresse the worth of the English nation at sea in the times of old; it sufficeth me to un∣derstand, and know that these present times wherein we live, is not any waies inferiour (in this point) to the former, nor the reall value nor valour of the English any wayes decayed or alte∣red from its former ancient greatnesse, to its present splendor: what they have done, let Histories remember, and what they now doe, let the world witnesse and testifie throughout Europe.
+
+Example 6
+The Monarchy of INDIA. THE third part of the worlds glory is enclosed within the store-houses of rich and The third Empire of the world. opulent India, a countrey not onely inuested with magnificence, but arrogating a preheminence ouer other nations, both for spaciousnesse of ground, and all such blessings, wherewith the diuine prouidence hath made the ^oyes of men exceed.
+
+Example 7
+But see heere no doubt a sharpe and subtile difference put by the L. Cardinall betweene a Kingdome, and the goods of priuate persons. Goods, as his Lordship saith, are without life: they can be constrained by no force, by no example, by no inducement of their owners to lose eternall life: Subiects by their Princes may.
+
+Example 8
+Fishmonger, gave the summe of one hundred pounds towards the maintenance of poore Scholars, that studied. Divinity in the Vniversities of Oxenford and Cambridge, or else where. And his desire was, that some of them might be of the Towne of Ashborne, if any such could there be found fit for it. Otherwise he appointed the money to be imployed in Scholarships, in Sidney or Emanuel Colledge in Cambridge. Be∣side, hee gave to Christs Hospitall one hundred pounds. Iohn Berriman, Iohn Berry∣man his re∣spect of the poore.
+
+Example 9
+CHAPTER VI. OF THE COMPONENT PART OF THE PRICE OF COMMODITIES. CHAPTER VII. OF THE NATURAL AND MARKET PRICE OF COMMODITIES. CHAPTER VIII. OF THE WAGES OF labor. CHAPTER IX. OF THE PROFITS OF STOCK. CHAPTER X. OF WAGES AND PROFIT IN THE DIFFERENT
+EMPLOYMENTS OF labor AND STOCK. CHAPTER XI. OF THE RENT OF LAND. BOOK II. OF THE NATURE, ACCUMULATION, AND
+EMPLOYMENT OF STOCK. CHAPTER I. OF THE DIVISION OF STOCK. CHAPTER II. OF MONEY, CONSIDERED AS A PARTICULAR BRANCH
+OF THE GENERAL STOCK OF THE SOCIETY, OR OF THE EXPENSE OF MAINTAINING THE
+NATIONAL CAPITAL. CHAPTER III. OF THE ACCUMULATION OF CAPITAL, OR OF
+PRODUCTIVE AND UNPRODUCTIVE labor. CHAPTER IV. OF STOCK LENT AT INTEREST.
+
+Example 10
+Whereof you may send a certaine aduise, as well what you shall receiue of credit, and to what quantitie, as also what wares are remaining in your hands: which together well considered, you may aduertise vs as well for how many hundreth tonnes we must prouide fraight against the next yeere, as also what sortes, quantities and qualities of wares we shall send you, as well to pay your credite, as also to furnish the next aduenture after. Of this we would be answered largely.
+
+ FALSE NEGATIVES: CORE predicted as NEG
+Total: 150
+
+Example 1
+The poore Trade of a Carpenter was His meanes of maintenance, that had made all the world. Subiect He was to our infirmities, of Hunger, Thirst, Heat and Cold, Weari^^sse and Griefe, both of mind and Body, neither had Hee lesse afflictions, though He were free from sicknesse. But when the
+ time came that He should shew Himselfe to bee that Redeemer, that was to come, then was He most busily tempted by the devill, rail'd on, and reviled by His ministers, that praised themselves therefore: Say we not well, that thou art a Samaritane, and hast a devill?
+
+Example 2
+At this conceited tale of the Varinan, after wee had a little space laughed, I replyed; that such ignorance was now from the Academicks wholly exiled: for the grea est and gravest Students well per∣ceived, that long studie would dull and rebate the understanding, being by no externall receipt cheered. Upon which speech, all these three Antagonists with joynt force, made towards me, reassailing me with new reasons to undertake the defence of their Trade, objecting, how by mine owne mouth they would con∣demnè me, if they could not now at last after many perswasions; prevaile with me.
+
+Example 3
+A Merchant and Marrinour endures many stormes and tempests for the haven that is set before them: a Souldiar endures the heate of the battell for the spoile: a sicke man endures better pills and potions, yea cutting, for the health set before him: and let us endure all calamities, sicknesse, poverty, banishment, imprisonment, death of friends and Children, losse of goods and of life, for the unspeakeable joy set before us: Such joyes, as neither eye hath seene, nor eare heard, neither ever entred into the heart of man to conceive.
+
+Example 4
+There was no guile in Christ; and therefore it is probable, they are not true Christians, because they are not herein made like unto Christ: yea deceit and guile is made a signe of a wicked man, Psal. 36.1, 3. And therfore such as are given to the sins of deceit and hypocriticall dealing, are in a miserable case, especially such as cover their deceit with smooth words, Ier. 9.8. Pro. 26.24.&c. 2. And such as make a trade of it, give their tongues to evill, and frame deceit, and binde their tongues to lies, and teach their tongues to speak evill lies. Ier. 9.5. 3.
+
+Example 5
+In our daies by the conjuration of Cambraie, it was besieged by Maximilian with seven hundred French Launces, a thousand two hundred men at Armes, Italians: 18000. Dutch foot: six thousand Spaniards: two thousand Italians in pay: and six hundred Adventurers of divers Na∣tions, with a huge quantitie of Artillery, and all other Munition.
+
+Example 6
+The exemplification of the embleme I commend to him, to whom our Saviour hath left his whip to void, and cleanse this temple, and to discipline all sorts of bad merchants in it. The motto or word belongeth properly to them to publish and proclaime it, whose stile is vox clamantium, the voice ofMat. 3.3. cryers; not the sweet voice of singers to lull men asleep in security, with melodious streines of time-serving and eare-pleasing Madrigals and Fancies: but the strong and loud voice of Cryers, to
+ call all men into the Court, and summon them to the barre of Christs judgement: hee that promiseth his Apostles and their successors to give them aLuk. 21.15.
+
+Example 7
+And sometimes it is a sole cause of madnesse, as you may read in the first book of Cap. de Mel. Sken∣kius medicinall observations. A young Marchant going to Nordeling Faire in Germany, for tenne daies space never went to stoole, at his returne he was tam delirus, vt vix se homi∣nem agnosceret. grievously melancho∣ly, thinking that he was robbed, and would not bee perswa∣ded but that all his mony was gone. His frends thought hee had some Philtrum giuen him, but Cnelinus a Physition being sent for, found his aluus astrictus causa. costiuenesse alone to bee the cause, and therevpon gaue him a Clister, and he was speedily recouered. Trincauellius consult. 35. lib.
+
+Example 8
+And though hee worketh not visible miracles for them, yet they feele and finde that he is oftentimes mighty, and wonderfull inpreseruing them, in prouiding for them, in assisting them, and in comforting them, when else without that prouidence of his, they knowe they had miscaried. Againe, whereas God himselfe vouchsafeth in Noahs danger, to be the Master and Pilot of this Arke, that so it may saue him and his houshold; we learne the auntientie and dignitie of the trade of Mariners, Saylers, and Maisters of ships. The auntientie: For we see it is as old as Noah, as old as this second world, euen 4000. yeeres olde.
+
+Example 9
+it be true that upon these event, many adventurer, which have former well affect the business when they see such unexpected tragedy, withdraw themselves and their money from adventure notwithstanding it lessen much the preparation, yet it hinder not the resolution of that honourable lord appoint, lord governor to go, in his own person, the lord war who, together with the rest of the adventurer assist his set forth, have in their wisdom right weigh that to the desire end of all good action in this life. the way do lie as well, with rough and craggy step, as smooth and easy path do. wisdom right. weigh that to the desire end of all good action in this life.
+
+Example 10
+19.27. all things or the world, to follow Iesus, whose kingdome was not of I h 18.36. this world, whose pouertie was so great, that hee was borne in Luke 2.7. another mans house, and buried in another mans Matt. 27.60 tombe, as not hauing Matt. 8.20. wherein to rest his head. Aug p. 89. They forsooke all that little they had, and all the great things they desired to haue. They did not C i tan. M seulu . Ar ius in loc. abandon vtterly their estate (for S. Peter afterward vsed his ne s and followed his trade, Iohn 21.3.) but they so subdued their will vnto Gods will, as that they counted all things, Philip 3.
+
+
+L1 MODEL OUTPUT:
+Confusion matrix:
+[[1993    0]
+ [  10 1930]]
+
+Classification report:
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00      1993
+           1       1.00      0.99      1.00      1940
+
+    accuracy                           1.00      3933
+   macro avg       1.00      1.00      1.00      3933
+weighted avg       1.00      1.00      1.00      3933
+
+ROC AUC: 0.99970774
+Saved TF-IDF vectorizer and classifier to /models/
+Number of non-zero coefficients: 39
+Top 15 positive words — CORE:
+trade 171.5755171901112
+merchants 144.38820613477765
+merchant 120.95471731046814
+marchants 88.13700606722418
+marchant 66.65593215150176
+staple 55.88985953617076
+factor 55.62111559735334
+adventurers 40.7238439445994
+chapman 36.54789972118891
+traders 33.77716692854634
+adventurer 30.108584609068135
+purser 24.939021989462837
+manufacturer 16.258710552115787
+venturers 10.805520340978067
+importer 6.806182459928979
+Top 15 negative words — NEG:
+god -3.101387331561703
+that -2.49891335657596
+not -0.9533691126742798
+christ -0.8585818236453232
+it -0.845259223952856
+was -0.37411138774597924
+him -0.14538916839000962
+he -0.10305908849605358
+Ship comparison
+ shipping 0.0
+Ship comparison
+ ships 0.0
+Ship comparison
+ ship 1.644465174946943
+Examining chunks the model misclassified:
+
+ FALSE POSITIVES: NEG predicted as CORE
+Total: 0
+
+ FALSE NEGATIVES: CORE predicted as NEG
+Total: 10
+
+Example 1
+The nineteenth sorte of Ling was Fumb-LING, which is for their dyets who haue beene long maried and can get no children. The twenteeth was Ming-LING, which was for Wine-marchants, Vintners, Brewers, and Apothecaries. Iumb-LING and Tumb-LING, for the keepers and Cupid an haunters of vaul∣ting houses. Fid LING, Fud-LING, and Stumb-LING from the Schooles of Dauncing, and Drinking. The twenty sixt sorte of Ling was Bung LING, which was the fare of Quack-s l∣u r , Mountebanckes Ratcatching Waterca∣sters, and also for all bo hing Artificers and cobling Trades-men. Mumb-LING was for those that had no need of the Tooth-drawer. Ster-LING money was at such a Scant-LING, Why these Ships are called SHIPS.
+
+Example 2
+But the
+      labor of the manufacturer fixes and realizes itself in some particular
+      subject or vendible commodity, which lasts for some time at least after
+      that labor is past. It is, as it were, a certain quantity of labor
+      stocked and stored up, to be employed, if necessary, upon some other
+      occasion. That subject, or, what is the same thing, the price of that
+      subject, can afterwards, if necessary, put into motion a quantity of
+      labor equal to that which had originally produced it. The labor of the
+      menial servant, on the contrary, does not fix or realize itself in any
+      particular subject or vendible commodity.
+
+Example 3
+{Some French authors of great learning and ingenuity
+      have used those words in a different sense. In the last chapter of the
+      fourth book, I shall endeavor to shew that their sense is an improper
+      one.} Thus the labor of a manufacturer adds generally to the value of the
+      materials which he works upon, that of his own maintenance, and of his
+      master’s profit. The labor of a menial servant, on the contrary, adds to
+      the value of nothing.
+
+Example 4
+It is the wisdom of the state only, which can render it for
+      his interest to give up the greater part of his time to this peculiar
+      occupation; and states have not always had this wisdom, even when their
+      circumstances had become such, that the preservation of their existence
+      required that they should have it. A shepherd has a great deal of leisure; a husbandman, in the rude state of
+      husbandry, has some; an artificer or manufacturer has none at all.
+
+Example 5
+Now a Franck gale of winde goe with him, Maister Franke, we haue too few such knight aduenturers: who would not sell away competent certainties, to purchase (with any danger) excellent vncertainties? your true knight venturer euer does it. Let his wife seale to day, he shall haue his money to day. Qui.
+
+Example 6
+make 4 standard clothes of cleane wooll, called sorting clothes, weighing 60 li. the cloth, and being 24 yards long of 6½. quar∣ters broad. Now in the weight is to be observed that the clothes be well scoured, thicked, milled, and fully dryed: and in the mea∣sure that the same be measured by the yard and inch, within the list, concerning the bredth, all which I will for the benefit of cloth-traders insert in this following collection. Bredth. Weight. Measures. Kent, Yorke, and Reading clothes of 6½. qu. 86 li. 30 & 34 yds. Suffolke, Norfolke, and Essex clothes of Breadth, weights and Measures of English clothes. 7 quar. 80 li. 29 & 3 yds.
+
+Example 7
+First, they goe with lesse charge then others both for men and victualls. Their ships requiring fewer per∣sons to man them, and their men lesse victuall and courser to keepe them, then ours. Besides, many of them are venturers, and so sharers in the gaine: And therefore wilbe content to liue vvith little, to indure all difficulties, to vvorke out all hazards with pati∣ence, and bee good husbands for the generall, whilst they know the profit redounds to their particulars. 2.
+
+Example 8
+Another Digreſſion hee makes for the defence of his groſſe error committed in his Canker of of Englands Common-wealth:In his Canker. p. 46. where he wiſht, That other Nations might take vpon them to make our Clothes, which might ſaith hee, be eaſily remedied, by ſelling our wolles the dearer, whereof they muſt make them. Can there bee any defence for ſuch a defeiſance? You ſhall heare the beſt he hath, In the latter time of Queene Elizabeth of bleſſed memory,P. 47.and vntill the ſecond yeare of our moſt gracious Lord King Iames, wolles were permitted to be tranſported by the Staplers and others.
+
+Example 9
+When he carried them from his workhouse to his shop, he
+      must have valued them at the price for which he could have sold them to a
+      dealer or shopkeeper, who would have bought them by wholesale. If he
+      valued them lower, he lost a part of the profit of his manufacturing
+      capital. When, again, he sold them from his shop, unless he got the same
+      price at which a shopkeeper would have sold them, he lost a part of the
+      profit of his shop-keeping capital.
+
+Example 10
+His employer, if he is a manufacturer, will charge upon the price of his
+      goods the rise of wages, together with a profit, so that the final payment
+      of the tax, together with this overcharge, will fall upon the consumer. If
+      his employer is a farmer, the final payment, together with a like
+      overcharge, will fall upon the rent of the landlord. It is otherwise with taxes upon what I call luxuries, even upon those of
+      the poor. The rise in the price of the taxed commodities, will not
+      necessarily occasion any rise in the wages of labor. A tax upon tobacco,
+      for example, though a luxury of the poor, as well as of the rich, will not
+      raise wages.
