@@ -1,0 +1,178 @@
+---
+title: "Text as Data: Term Project R stuff"
+author: "Clarke Campbell"
+format: 
+  html:
+    code-overflow: wrap
+    fig-align: center
+editor: visual
+---
+
+### December 6, 2026
+
+## Loading Packages
+
+```{r}
+#| output: FALSE
+#| label: loading-packages
+
+library(tidyverse)
+library(tidytext)
+library(scales)
+library(rvest)
+library(xml2)
+library(quanteda)
+library(quanteda.textstats)
+library(ggpattern)
+library(grid)
+library(ggwordcloud)
+library(udpipe)
+```
+
+## Loading and Formatting the Text
+
+```{r}
+#| label: reading-html-to-full-text
+
+full_diaries <- read_html("ArmyDiariesCAW19551956.html")
+
+# Removing chapter headings, subheadings, end-of-chapter map captions, and struck-through text
+full_diaries |>
+  html_elements("span.c8.c24, span.c18.c8, span.c8.c30, span.c23, span.c6") |>
+  xml_remove()
+
+# Splitting the diary by entry date (e.g., "Jan XX") - C14 is typical, C36 C30 where there is additional text in the entry date line, and C27 C9 in the green supplementary chapter (January 1956)
+xml_add_sibling(html_elements(full_diaries, "span.c14, span.c36.c30, span.c27.c9"), "text", "||SPLIT_HERE||", .where = "before")
+
+full_diary_texts <- full_diaries |>
+  html_text2()
+
+broken_text_pieces <- str_split(full_diary_texts, "\\|\\|SPLIT_HERE\\|\\|")[[1]]
+
+# Cleaning up any empty strings resulting from the splits
+cleaned_entry_pieces <- broken_text_pieces[str_length(str_trim(broken_text_pieces)) > 0]
+
+# Removing the diary document front matter (table of contents, contacts, etc.)
+cleaned_entry_pieces <- cleaned_entry_pieces[-1]
+
+# Removing the single duplicate entry header (Jan 1, 1956): 
+cleaned_entry_pieces <- cleaned_entry_pieces[-368]
+```
+
+There are 682 documents in the corpus: one for each day from December 30, 1954 to November 10, 1956.
+
+```{r}
+#| label: creating-tibble-for-tidytext
+
+# Combining into a tibble for tidytext workflows
+diary_tibble_raw <- tibble(
+  text_id = seq_along(cleaned_entry_pieces),
+  text = cleaned_entry_pieces
+)
+
+# Separating the initial date information for each entry
+
+diary_tibble_clean <- diary_tibble_raw |> # Separating the entire header
+  mutate(
+    date_header = str_extract(text, "^[^\\n\\r]+"),
+    text_body = str_remove(text, "^[^\\n\\r]+[\\n\\r]+")
+  ) |>
+  select(!text) |> # Splitting the header into date and caption (including year)
+  separate_wider_regex(
+    cols = date_header,
+    patterns = c(date_header = ".{6}", caption = ".*"),
+    cols_remove = TRUE
+  ) |>
+  mutate(
+    year = case_when( # Assigning the right year to all documents
+      text_id == 1 | text_id == 2 ~ "1954",
+      text_id > 2 & text_id < 368 ~ "1955",
+      text_id >= 368 ~ "1956"
+      ),
+    full_date = ymd(paste(year, date_header)),
+    week_day = as.factor(weekdays(full_date)),
+    week_day = factor(week_day, levels = c("Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday")),
+    month = month(full_date),
+    month2 = case_when(
+      year == 1954 ~ (month - 12),
+      year == 1955 ~ month,
+      year == 1956 ~ month + 12
+    )
+  )
+
+diary_tibble_clean
+```
+
+```{r}
+#| label: exporting-cleaned-entries-for-use-in-spacy
+
+jsonlite::write_json(
+  diary_tibble_clean,
+  path = "/Users/clarkecampbell/Text as Data/diary_entries.json",
+  dataframe = "rows",
+  pretty = TRUE
+)
+
+```
+
+```{r}
+#| label: anchor-word-occurrence-across-docs
+
+diary_tibble_clean |>
+  mutate(
+    home_count = str_count(
+      text_body,
+      regex("\\bhome\\b", ignore_case = TRUE)
+    )
+  ) |>
+  ggplot(aes(text_id, home_count)) +
+  geom_point(size = 0.01) +
+  theme_minimal() +
+  labs(
+    x = "Day Number",
+    y = "Number of \"home\" Occurrences"
+  ) +
+  geom_smooth()
+
+
+diary_tibble_clean |>
+  mutate(
+    home_count = str_count(
+      text_body,
+      regex("\\bhome\\b", ignore_case = TRUE)
+    )
+  ) |>
+  count(home_count)
+```
+
+```{r}
+diary_tibble_clean |>
+  mutate(
+    month = lubridate::floor_date(as.Date(full_date), "month"),
+    home_count = str_count(
+      text_body,
+      regex("\\bhome\\b", ignore_case = TRUE)
+    ),
+    word_count = str_count(text_body, boundary("word"))
+  ) |>
+  group_by(month) |>
+  summarise(
+    home_per_1000 = 1000 * sum(home_count) / sum(word_count),
+    .groups = "drop"
+  ) |>
+  ggplot(aes(month, home_per_1000)) +
+  geom_line(linewidth = 0.7, colour = "#256A87") +
+  geom_point(size = 2, colour = "#256A87") +
+  scale_x_date(date_breaks = "3 months", date_labels = "%b %Y") +
+  scale_y_continuous(limits = c(0, NA)) +
+  theme_minimal() +
+  theme(axis.text.x = element_text(angle = 45, hjust = 1)) +
+  labs(
+    x = NULL,
+    y = '"home" mentions per 1,000 words',
+    title = 'Monthly density of "home"',
+    caption = "December 1954 and November 1956 have partial coverage."
+  )
+```
+
+## 
