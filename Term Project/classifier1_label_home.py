@@ -1,15 +1,3 @@
-"""Create weak labels and a table I can review before classification.
-
-The unit of analysis is one occurrence of 'home', not one diary entry.
-origin_family: an established household, community, or place of origin.
-residence: a dwelling or current accommodation, including someone else's.
-exclude: a use outside this two-category task, not a third training category.
-
-These rules propose labels; they do not establish the meaning of a passage.
-I can override a suggestion in manual_label with origin_family, residence,
-exclude, or unsure. Leaving manual_label blank keeps the weak suggestion.
-"""
-
 import csv
 import json
 import re
