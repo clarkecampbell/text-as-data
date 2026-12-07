@@ -1,0 +1,206 @@
+﻿entry_id,date,paragraph_number,contains_home,paragraph_text,predicted_entities,corrections,missed_entities,notes,review_status
+33,1955-01-31,3,True,"Called home around 4:00 PM (6:00 PM St. Louis time) and it was good hearing Mom’s and Morton’s voices. Carolyn wasn’t home, consequently, I wasn’t able to speak with her. As per usual I had nothing really new to say (other than that which I had written in my last letter) but a phone call is much more personal than a letter.","1. around 4:00 PM [TIME]
+2. 6:00 PM [TIME]
+3. St. Louis [GPE]
+4. Morton [PERSON]
+5. Carolyn [PERSON]",,,,Not reviewed
+46,1955-02-13,4,False,"Since tomorrow was supposed to be the day we hit Yokohama, we had our big meal this evening and it was quite good. We had steak, potatoes, corn on the cob, ice cream and sauce, cake, hard candy and whole wheat bread. It would be great to have such a meal every day.","1. tomorrow [DATE]
+2. the day [DATE]
+3. Yokohama [GPE]
+4. this evening [TIME]",,,,Not reviewed
+48,1955-02-15,2,False,"Played bridge, and began reading the novel, “Not As a Stranger”. It is fairly good, but mighty long – 940 pages.","1. Played [PERSON]
+2. 940 [CARDINAL]",,,,Not reviewed
+52,1955-02-19,1,True,"About 700 men came on board ship, destination United States via Pusan. (Sure would like trade places with any of them) Our breakfast was messed up and I missed a little of the farewell “goings on”. They had a Navy band, Japanese girls, military and civilian personnel and families of Japanese brides all performing, crying or waveing goodbye. With such an adieu, our ship put to sea about 10:00 AM. Two tugs maneuvered us out in the harbor, turned us around, and pointed our bow towards the first of the breakwater openings. There were two such breakwaters in THE HARBOR. The sea in the harbor was calm, the weather was cool and hazy, and the thoughts of those on board were varied. Those going home were happy, those headed for Pusan were wondering the assignment that awaited them. (Me in particular.)","1. About 700 [CARDINAL]
+2. United States [GPE]
+3. Pusan [GPE]
+4. Navy [ORG]
+5. Japanese [NORP]
+6. Japanese [NORP]
+7. about 10:00 AM [TIME]
+8. Two [CARDINAL]
+9. first [ORDINAL]
+10. two [CARDINAL]
+11. Pusan [GPE]",,,,Not reviewed
+74,1955-03-13,6,False,"We finally got to Tong Nae and walked around the area. There were 5- 8 buildings in which the Buddhists prayed. The buildings weren’t long, and were only about 250 years old although the original temple was said to have been built in the 600s A.D. The temples were similar to the ones we saw last Sunday; plain on the inside, mats on the floor, brightly colored wooden ceiling beams, a statue of Buddha and perhaps some others, and a table in front of Buddha on which was a gourd and stick which was beaten while they prayed. It was an interesting day.","1. Tong Nae [PERSON]
+2. 8 [CARDINAL]
+3. Buddhists [NORP]
+4. only about 250 years old [DATE]
+5. the 600s A.D. [ORG]
+6. last Sunday [DATE]
+7. Buddha [PERSON]
+8. Buddha [PERSON]
+9. an interesting day [DATE]",,,,Not reviewed
+84,1955-03-23,1,True,"Today I had a good opportunity to see the inside of what may be labeled an average Korean house. It was small, with paper walls with some wood paneling around the doors and partitions. This house had no heat, no electricity, no running water, and no flushing toilets. The toilet was a hole in the floor in a small closet size room. Kerosene lamps were used for illumination. It was a typical American home of the 19th Century.","1. Today [DATE]
+2. Korean [NORP]
+3. Kerosene [PERSON]
+4. American [NORP]
+5. the 19th Century [DATE]",,,,Not reviewed
+85,1955-03-24,2,False,"The establishment was located about 100 yards from the ocean, adjacent to the nicest beach I have seen in Korea. I understand it is quite the “Coney Island” for Koreans when summer rolls around. The general appearance of the neighborhood was quite clean and there was an air of charm surrounding the homes. It was getting dark when we went, consequently, not very much of the scenery could be seen.","1. about 100 yards [QUANTITY]
+2. Korea [GPE]
+3. Coney Island [LOC]
+4. Koreans [NORP]
+5. summer [DATE]",,,,Not reviewed
+86,1955-03-25,1,False,"I had set aside this evening to study, but the library was closed so I went to the Service Club and read some magazines, and watched some dancing. Typical dissipated evening.","1. this evening [TIME]
+2. evening [TIME]",,,,Not reviewed
+95,1955-04-03,8,True,"It was getting late, so I ate, got a lift via JCC to the train station, and caught the 8:00 sleeper for home – Pusan if you please.","1. 8:00 [TIME]
+2. Pusan [GPE]",,,,Not reviewed
+105,1955-04-13,1,True,"Coming home from work I ran across an interesting incident. As I was walking near the RTO, I heard a voice, and turned to see what the commotion was about. I saw a Korean boy chasing a G.I., and yelling at him about some money that was due him. When the Korean got to the G.I., the G.I. began hitting him with all his might, while the boy was tugging and grabbing at the GI’s camera and clothing. The GI. (a young fellow about 20-21 years old) meanwhile broke away and walked rapidly toward the Service Club. Two other Koreans converged on the G.I., one of whom grabbed a rock and made motions that he was going to throw it.","1. RTO [ORG]
+2. Korean [NORP]
+3. G.I. [GPE]
+4. Korean [NORP]
+5. G.I. [GPE]
+6. G.I. [GPE]
+7. GI [ORG]
+8. GI [ORG]
+9. the Service Club [ORG]
+10. Two [CARDINAL]
+11. Koreans [NORP]
+12. G.I. [GPE]
+13. one [CARDINAL]",,,,Not reviewed
+110,1955-04-18,1,False,"Another typical day in Korea. Did a little work at the Section, but not much. What work I did, consisted of writing up a summary of Do’s and Don’ts on cashing checks at the sub-branches, and then talking about same to a meeting of representatives of all the sub-branches. Nothing spectacular, but a little different and perhaps a little bit of a challenge. Responsibility (other than C.S. Army crap) and challenging work has been few and far between in the Army.","1. Korea [GPE]
+2. Do’s and [ORG]
+3. Don’ts [ORG]
+4. C.S. Army [ORG]
+5. Army [ORG]",,,,Not reviewed
+118,1955-04-26,1,True,"Finally got my package from home – 7 weeks in route. It was good to see civilian clothes again, and I am looking forward to wearing them while on leave. Beside the clothes, I received my tennis shoes, sun glasses, American Government Book, sweat shirt and a tooth brush. It looks as if I am ready for a long stay in Frozen Chosin.","1. 7 weeks [DATE]
+2. American Government Book [ORG]
+3. Frozen Chosin [PERSON]",,,,Not reviewed
+135,1955-05-13,3,False,"I next went by bus to Repulse Bay, where I had a great lunch for $8.50 HK (about $1.50 U.S). The beach looked good and I will have to returned later with my bathing suit. Before I returned back I also visited the small village of Stanley, and its Chinese inhabitants","1. Repulse Bay [PERSON]
+2. $8.50 HK [MONEY]
+3. about $1.50 [MONEY]
+4. U.S [GPE]
+5. Stanley [ORG]
+6. Chinese [NORP]",,,,Not reviewed
+204,1955-07-21,3,False,"Went over to the Sukiran Library after class, and read a little about Hinduism. The religion is a mystery to me, and I would like to find out a little more about it before I visit the country. (Wishful plans!) From what I can figure out, endless reincarnation is the bane of Indian life and every good Hindu wants to rid himself of it, and thus reach salvation. Various sects preach different ways to this salvation, – knowledge, devotion or sacrifice. Perfection of these will mean MOKSHA (salvation)","1. the Sukiran Library [ORG]
+2. Hinduism [NORP]
+3. Indian [NORP]
+4. Hindu [NORP]
+5. MOKSHA [ORG]",,,,Not reviewed
+226,1955-08-12,3,True,"The girls waited till the other people had gone in, and then joined me at the front door. I sat down first – in the middle of 3 seats – but they decided to both sit together on my right. The conversation was mainly between themselves, with my getting in one or two words. After the show was out, we went to the ball field and watched for a few innings before I took them home. Some date!","1. first [ORDINAL]
+2. 3 [CARDINAL]
+3. one [CARDINAL]
+4. two [CARDINAL]",,,,Not reviewed
+229,1955-08-15,2,True,"Some boat mail came in today, and I received my weekly Post Dispatch. This time I got 2 issues, and I spent the evening reading back papers, plus the Time magazine that I get through the mail on Mondays. It is really good to get the home town papers, as it brings one up to date on what is happening with the folks back in old St. Louie. In this way I will be somewhat cushioned for the shock of being away for over a year and a half, and having to get accustomed to all the new construction and projects.","1. today [DATE]
+2. weekly [DATE]
+3. Post Dispatch [ORG]
+4. 2 [CARDINAL]
+5. the evening [TIME]
+6. Time [ORG]
+7. Mondays [DATE]
+8. one [CARDINAL]
+9. St. Louie [GPE]
+10. over a year and a half [DATE]",,,,Not reviewed
+233,1955-08-19,4,True,"I guess I lean towards the later view, particularly if a fair and equitable board is set up. I believe that an island like Okinawa, with a limited population of say 800,000, is easier to disrupt and then provide for than a country such as Japan. It is inevitable that the standard of living will rise here, and that even though the Ryukyans don’t admit it, they are in a way appreciative of the opportunity to further themselves. Still, I believe they prefer going back to Japan as against home rule, and herein lies a problem for the U.S.","1. Okinawa [PERSON]
+2. 800,000 [CARDINAL]
+3. Japan [GPE]
+4. Ryukyans [NORP]
+5. Japan [GPE]
+6. U.S. [GPE]",,,,Not reviewed
+244,1955-08-30,1,False,"9 more months and I’ll be out, – honey, honey! Won’t be long? With every ship that leaves Okinawa, a few of the boys in camp Kue leave for the “Hew Ess A.” The longer that I am here, the better I get to know most of the fellows, and the sorrier I am to say good bye. Oh, I guess I can’t really say that I am sorry, for I am happy for them that they are leaving for the states; and also, there aren’t any of them that I spend most of my time with.","1. Okinawa [PERSON]
+2. Kue [PERSON]
+3. the “Hew Ess A. [WORK_OF_ART]",,,,Not reviewed
+246,1955-09-01,5,True,"Around 9 PM we met a waitress that works in the mess hall, and we asked her when the last bus goes to Naka. Sure enough, the last bus had left or was about to leave in a few minutes. We hurried to the bus station and boarded the bus. Before this, a little boy (8 years old) had followed us as we walked around. He was quite friendly and full of pep and energy, so we decided to buy him a soda and some gum. He really was a sight, dressed in a little kimono and drinking a Pepsi-cola. After talking to him awhile, he said Sayonara and went home.","1. Around 9 PM [TIME]
+2. Naka [ORG]
+3. a few minutes [TIME]
+4. 8 years old [DATE]
+5. Pepsi [ORG]
+6. Sayonara [PERSON]",,,,Not reviewed
+250,1955-09-05,3,False,"We visited the lighthouse, fishing dock, and park. Along the way we discussed things in general that I wasn’t too clear on, and also various customs we saw along the way. I took their picture and the girl (about 18 years) asked for a copy, so I guess I am somewhat indebted to follow thru. All in all I had a very pleasant afternoon.","1. about 18 years [DATE]
+2. a very pleasant afternoon [TIME]",,,,Not reviewed
+259,1955-09-14,2,True,"Checked out of the hotel and took the afternoon train to Osaka. Spent the remainder of the afternoon buying some Japanese stamps and looking for gifts that I could send home. Either I am awful stopid or have no imagination, but I will be darn if I could find anything to buy. Pottery, lacquerware, textiles etc. don’t seem worthwhile to me, so I decided not to send home stuff just to be sending it home.","1. afternoon [TIME]
+2. Osaka [GPE]
+3. afternoon [TIME]
+4. Japanese [NORP]",,,,Not reviewed
+309,1955-11-03,1,False,"Finished reading the book, “The Age of Conformity” by Alan Valentine. While there was quite a bit that I did not agree with, still some of the basic premises are worth thinking about. The U.S. is without a doubt the greatest materialistic nation in the history of the world, and the production prowess is also tops. However, the social and cultural progress has not progressed at the same rate and consequently there is much to be desired along these avenues. Too many Americans are sold on the “average” or “common man” denominator for the U.S. Consequently they dislike high and low brows and strive fervently to be good middlebrows. (Later, on this same subject)","1. The Age of Conformity [WORK_OF_ART]
+2. Alan Valentine [PERSON]
+3. U.S. [GPE]
+4. Americans [NORP]
+5. U.S. [GPE]",,,,Not reviewed
+313,1955-11-07,2,False,"Can’t complain in any way. Have my health, good family relations and a desire to learn as much as I can. My life thus far has been easy, with few periods of extremely hard work. As a matter of fact, most of my life thus far has been in school and with society providing the meat and water. Actually society is too broad and also not entirely correct, for Mom has been the driving force behind our family, depriving herself so that the 3 kids can finish college and have a good basis for setting out in the cruel or demanding world.","1. Mom [PERSON]
+2. 3 [CARDINAL]",,,,Not reviewed
+375,1956-01-08,4,True,"The Howarah Bridge across the river is an engineering masterpiece and is one of the largest steel girder bridges that I have ever seen. On each side of the bridge are my docks, small and large boats, and men working in the hot sun. Near the docks are poor houses and equally destitute men walk, lie, bathe, sit, eat, and exist in the streets (I would venture that one sees 90-95% males on the streets, the women supposedly being at home)","1. The Howarah Bridge [WORK_OF_ART]
+2. 90-95% [PERCENT]",,,,Not reviewed
+384,1956-01-17,1,False,"The last 2 days haven’t been very eventful, although here and there were a couple of interesting moments. Around 7 AM we were awakened by a lot of shouting at one of the stops on the way to Amritsar. It developed that a large crowd of laborers had come to the train station to welcome two of their leaders. They were shouting the names of the leaders, plus throwing in the word Comrade, etc, and the fellow I talked to assumed they were Communists. Had to chuckle when the men emerged from the air conditioned cars and proceded up the line receiving garlands around their necks. “Pep leaders” kept the crowd spirited and yelling constantly.","1. n’t [GPE]
+2. Amritsar [ORG]
+3. two [CARDINAL]
+4. Communists [NORP]",,,,Not reviewed
+401,1956-02-03,2,False,"Read some of the newspapers and magazines that had accumulated and around 9 PM I journeyed up to the familiar club on the hill – the Castle Terrace Club. Felt good to be back as I think this is one of the nicer clubs in Asia; however, I had the feeling that I was re-entering the old routine mighty fast.","1. 9 PM [TIME]
+2. the Castle Terrace Club [ORG]
+3. Felt [PERSON]
+4. Asia [LOC]",,,,Not reviewed
+457,1956-03-30,2,True,"I talked to Ted Sjobery who had been in the Merchant Marine (like Morton) and said that it might be possible to get a job on a foreign ship. Probably my best bet would be to fly to Hong Kong and inquire there about getting a job. However, I have my doubts concerning this latter way of going home.","1. Ted Sjobery [PERSON]
+2. the Merchant Marine [WORK_OF_ART]
+3. Morton [PERSON]
+4. Hong Kong [GPE]",,,,Not reviewed
+476,1956-04-18,3,True,"After the movie, Sam, Copeland (M/Sgt who lives in our hut and who is quite decent – for a RA) adjourned to Hut 722 bar for a couple drinks. The bar comes in handy and provides an inexpensive means of passing the evening. Sam is awaiting travel orders home and is quite anxious to leave the Rock, – and I guess for that matter, who isn’t?","1. Sam [PERSON]
+2. RA [GPE]
+3. Hut 722 [NORP]
+4. Sam [PERSON]",,,,Not reviewed
+487,1956-04-29,4,False,"In the evening I went to the new Sukiran Field House and heard the Air Force Concert. The music was delightful and quite refreshing and I and the other 5-6,000 thoroughly enjoyed ourselves. The program was quite varied and both classical, cowboy, spirituals, novelty etc. was included.","1. Sukiran Field House [ORG]
+2. 5 [CARDINAL]",,,,Not reviewed
+491,1956-05-03,1,True,"I sort of piddled around the day, expecting that I would have no trouble getting a hop to Japan. Worked in the morning and did a couple odd jobs. In the afternoon I stuck around the orderly room, and when I hadn’t been alerted by 1 PM I called Air Priorities. Just my luck – all the rifle match participants were on their way home and thus no space for those on leave. Oh well, maybe Sunday!","1. the day [DATE]
+2. Japan [GPE]
+3. the morning [TIME]
+4. 1 PM [TIME]
+5. Air Priorities [ORG]
+6. Sunday [DATE]",,,,Not reviewed
+518,1956-05-30,4,True,"Back to Kue, Hut 716 (my new home the last 2 weeks) and to bed – the last time as a soldier!",1. the last 2 weeks [DATE],,,,Not reviewed
+523,1956-06-04,1,True,"Checked in with BOAC in the morning and found that my reservation for Tuesday’s flight had been confirmed. Not much to see in Singapore so I decided to go to Johore. Took a bus to this – the Southern most Malay State – and enjoyed the scenery as we rode across Singapore Island, the causeway and into Johore. Sections along the highway were almost like jungles, with many trees and thick underbrush. Other parts of the countryside were composed of modern houses, schools and factories and made one think of a highway scene back home.","1. the morning [TIME]
+2. Tuesday [DATE]
+3. Singapore [GPE]
+4. Johore [GPE]
+5. Southern [NORP]
+6. Malay State [NORP]
+7. Singapore Island [LOC]
+8. Johore [GPE]
+9. one [CARDINAL]",,,,Not reviewed
+549,1956-06-30,2,True,"The rest of the things we saw were mostly Biblical (for Mo_’s sake) such as the home of Aranias, the place at the city gate where Paul was lowered in a basket to escape the Roman soldiers (!!) and the ancient wall of Damascus. We walked through the BAzaar and I think it is the nicest that I have seen in the Middle East. It is covered from sun and rain, and is quite extensive in length. I think one could buy almost anything, – from staple goods to tourist prizes such as inlaid boxes. (I bought one for $1.40)","1. Biblical [ORG]
+2. Aranias [PERSON]
+3. Paul [PERSON]
+4. Roman [NORP]
+5. Damascus [GPE]
+6. BAzaar [ORG]
+7. the Middle East [LOC]
+8. 1.40 [MONEY]",,,,Not reviewed
+570,1956-07-21,4,False,"Talked to a Greek air force jet pilot for a couple of hours, and enjoyed his comments on Greece, the Communist war in 1945-48, Greek women, and his 1 ½ years in the United States. He is a happy go lucky, lady-killer, and is proud of what he is doing. It appears that the Greek people think higher of their Army positions, as the relative pay and privileges make it quite attractive relative to the rest of the economy.","1. Greek [NORP]
+2. a couple of hours [TIME]
+3. Greece [GPE]
+4. Communist [NORP]
+5. 1945-48 [DATE]
+6. Greek [NORP]
+7. 1 ½ years [DATE]
+8. the United States [GPE]
+9. Greek [NORP]
+10. Army [ORG]",,,,Not reviewed
+580,1956-07-31,3,True,"Decided to rest awhile, and tow rite an overdue letter home. It seems that I am writing fewer and fewer letters, however, I just don’t seem to want to make more time available for letter writing. Also, it is quite expensive in Italy to mail things home. Around 5, I gathered my things together and went out to do a little sightseeing. Visited San Maria Maggiore Church, and as before, was interested in it because it is a huge, well-treasured church; and not because I like the decoration, figures and other garbage.","1. Italy [GPE]
+2. Around 5 [DATE]",,,,Not reviewed
+587,1956-08-07,2,False,"The nearby Baptistery (1153) and Cathedral (1063) are very nice, and we spent some time walking there and then sitting to study further the objects and designs that appear the best to us. I still can’t seem to care for the gold-flowery roof, baroque lines and lavish decorations of the Renaissance Churches. I feel sure that I would like them better if they were simple, particularly the ones we saw today.","1. 1153 [DATE]
+2. Cathedral [ORG]
+3. 1063 [DATE]
+4. the Renaissance Churches [ORG]
+5. today [DATE]",,,,Not reviewed
+613,1956-09-02,2,False,"I got up early at the Kohn house and read the paper and packed my bags while Al and Joanne slept. After they got up, I used Joanne’s iron to press some things while she prepared breakfast. The breakfast consisted of waffles and I sure enjoyed them. Since they planned to go to Mainz, they drove me to Wurzburg where I caught the train for Stuttgart. Must say that they were very kind and couldn’t do enough for me.","1. Kohn [PERSON]
+2. Al [PERSON]
+3. Joanne [PERSON]
+4. Joanne [PERSON]
+5. Mainz [PERSON]
+6. Wurzburg [PERSON]
+7. Stuttgart [GPE]",,,,Not reviewed
+628,1956-09-17,2,True,"I spent most of the day doing nothing more than sitting, walking and thinking. Near the hostel is a beautiful wooded area, with occasional farm houses and farm land, and a wide lake. I ambled down the road awhile, cutting a twig with my knife, and stopping once to bury a dead squirrel. After awhile I headed for the lake and parked my camera on a rock and myself next to it. For the next two and one-half hours I just sat and thought, occasionally writing a couple notes in a little black book I have for such thoughts. Most of my thoughts concerned what I plan to do when I get home, and I think I have pretty well decided to get a production job for 6-8 months. At the same time I think I will continue my law education, for no matter what I decide to do, I think it will benefit me. By June of next year I hope that I will have decided on exactly what I want to do, – whether it be labor relations, sales or productions.","1. the day [DATE]
+2. the next two and one-half hours [DATE]
+3. 6-8 months [DATE]
+4. June of next year [DATE]",,,,Not reviewed
+656,1956-10-15,3,False,"Arriving in Les Eyzies on the noon train, I set out for the 2 well known prehistoric grottos in the immediate locale. The first grotto – ”Combarelles” – consisted of a long, irregular cave with stalagmites and stalactites hanging from the ceiling. On the walls were scratches and crude designs of bison, fish and other objects, supposed to have been placed there by prehistoric man 15,000-30,000 years ago. The remarkable thing is that they found anything at all, and not the engraving, for this is quite a thing to have been done so long ago and to last until the present time. The second cave – “Font-de-Gaume” – had some paintings, and it was quite easy to recognize the outlines of the deer, and bison. Most of the colors are gone, the outline color being the only thing that remains.","1. Les Eyzies [FAC]
+2. noon [TIME]
+3. 2 [CARDINAL]
+4. first [ORDINAL]
+5. 15,000 [CARDINAL]
+6. second [ORDINAL]
+7. Font-de-Gaume [PERSON]
+8. bison [PERSON]",,,,Not reviewed
+666,1956-10-25,1,False,"I hope that the train ride from Granada to Algeciras (6 hours) was the last of the long train rides for a spell. I don’t know why the trains rock the way they do, but it makes reading a heavy strain on the eyes. Consequently, I spent the time looking out of the window and observing the landscape, houses and people. The land is strictly farm and/or grazing land, and some of it appears quite poor. There are a surprising number of rocky hills and plateaus in the Southern part of Spain. The houses are of mud and brick, but I liked the fact that they are whitewashed quite regularly.","1. Granada [GPE]
+2. Algeciras [ORG]
+3. 6 hours [TIME]
+4. rocky hills [GPE]
+5. Southern [NORP]
+6. Spain [GPE]",,,,Not reviewed

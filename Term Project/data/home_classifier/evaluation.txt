@@ -1,0 +1,40 @@
+HOME CLASSIFIER: HELD-OUT EVALUATION
+
+Only 35/36 test labels were entered manually. Overall scores combine agreement with manual labels and weak rules.
+Manual labels were assigned before examining test predictions.
+The weak rules were informed by prior close reading of this corpus.
+The small, selectively labeled test set may not represent ambiguous cases.
+
+Total labeled occurrences: 111; categories: {'origin_family': 77, 'residence': 34}
+Training: 75 occurrences in 61 entries
+Test: 36 occurrences in 27 entries
+Training labels: {'residence': 27, 'origin_family': 48}
+Test labels: {'origin_family': 29, 'residence': 7}
+
+Accuracy: 0.861
+Macro F1: 0.789
+Majority baseline accuracy: 0.806
+Majority baseline macro F1: 0.446
+
+               precision    recall  f1-score   support
+
+origin_family      0.929     0.897     0.912        29
+    residence      0.625     0.714     0.667         7
+
+     accuracy                          0.861        36
+    macro avg      0.777     0.805     0.789        36
+ weighted avg      0.870     0.861     0.865        36
+
+Rows = reference labels; columns = predictions.
+Category order: ['origin_family', 'residence']
+[[26  3]
+ [ 2  5]]
+
+Features: TF-IDF of words and two-word phrases in a target-marked context window.
+The target word was marked as TARGETHOME; no cluster labels, dates, or entry IDs were features.
+The vocabulary and TF-IDF weights were fit on training examples only.
+Diary entries were kept together across the train/test split.
+
+Instest_predictions.csv has mistakes and top_features.csv has feature weights.
+After evaluation, a separate final model was fit on all available labeled examples.
+The evaluation scores above belong to the training-only model, not that final refit.

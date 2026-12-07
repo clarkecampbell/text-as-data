@@ -1,0 +1,31 @@
+﻿favors_category,rank,feature,coefficient_toward_category
+origin_family,1,to,0.3836892153789158
+origin_family,2,get,0.31066277436624207
+origin_family,3,have,0.2917853648344789
+origin_family,4,t,0.28661317983797935
+origin_family,5,back targethome,0.2717727385802896
+origin_family,6,i will,0.25107377539662307
+origin_family,7,will,0.2393616508413179
+origin_family,8,send,0.22007329061755943
+origin_family,9,i,0.21951713029672226
+origin_family,10,i have,0.21732025358862062
+origin_family,11,i am,0.19439659670629417
+origin_family,12,it,0.19097613482826795
+origin_family,13,back,0.1896544487085413
+origin_family,14,i get,0.1877237474972087
+origin_family,15,pm,0.1849262539240355
+residence,1,a,0.4090765427253561
+residence,2,the,0.37377192795622116
+residence,3,streets,0.3043468196042979
+residence,4,the streets,0.3043468196042979
+residence,5,decided to,0.2788493124635444
+residence,6,in the,0.27223032466875485
+residence,7,people,0.2692474010647079
+residence,8,i was,0.25002494594660124
+residence,9,new,0.24052662807724148
+residence,10,decided,0.2352641927524494
+residence,11,late,0.23514802521907244
+residence,12,was,0.22902309913522473
+residence,13,the way,0.22024510194432592
+residence,14,targethome in,0.21764875216403728
+residence,15,for targethome,0.21017905920789928
